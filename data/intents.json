@@ -1,0 +1,9 @@
+{
+  "intents": [
+    {"tag": "store_hours", "patterns": ["what are your store hours", "when do you open", "when do you close"], "responses": ["Our demo store is open from 9 AM to 9 PM, Monday through Saturday."]},
+    {"tag": "returns", "patterns": ["what is your return policy", "can I return an item", "how do returns work"], "responses": ["Items can be returned within 30 days with proof of purchase and original tags." ]},
+    {"tag": "order_status", "patterns": ["where is my order", "track my order", "order status"], "responses": ["Please share your order number with a support agent so we can check its status." ]},
+    {"tag": "greeting", "patterns": ["hello", "hi", "good morning"], "responses": ["Hello! I can help with store hours, returns, and order-status questions." ]},
+    {"tag": "goodbye", "patterns": ["bye", "goodbye", "thank you"], "responses": ["You are welcome. Have a great day!" ]}
+  ]
+}
